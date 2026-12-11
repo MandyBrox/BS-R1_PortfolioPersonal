@@ -1,10 +1,11 @@
 import Navbar from './components/Navbar'
+import Hero from './components/Hero'
 
 function App() {
   return (
     <div className="container">
       <Navbar />
-      <h1>Mi portfolio personal</h1>
+      <Hero />
     </div>
   )
 }
