@@ -13,7 +13,7 @@ function Hero() {
             <div className="col-md-8 order-2 order-md-1">
                 <h1>Claudia Tenerife</h1>
                 <p>
-                Diseños creativos para proyectos que buscan destacar y no ser uno más.
+                Diseños creativos para proyectos que buscan destacar y no ser uno más
                 </p>
             </div>
 
