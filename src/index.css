@@ -21,6 +21,7 @@
   --code-bg: #f4f3ec;
   --accent: #0F5C63;
   --footer: #EC5800;
+  --progress: #A63E00;
   --accent-bg: rgba(170, 59, 255, 0.1);
   --accent-border: rgba(170, 59, 255, 0.5);
   --social-bg: rgba(244, 243, 236, 0.5);
@@ -129,4 +130,12 @@ code {
 
 .contenido-principal {
   max-width: 1126px;
+}
+
+.progress {
+  background-color: var(--footer);
+}
+
+.progress-bar {
+  background-color: var(--progress);
 }

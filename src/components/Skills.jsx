@@ -14,7 +14,7 @@ function Skills() {
         <div>
         {habilidades.map((habilidad) => (
             <div key={habilidad.nombre} className="row align-items-center justify-content-center mb-3">
-              <div className="col-4">
+              <div className="col-3 text-end">
                 <p>{habilidad.nombre}</p>
               </div>
               <div className="col-4">
