@@ -8,8 +8,8 @@ const habilidades = [
 function Skills() {
   return (
     <section id="habilidades">
-      <div className="container">
-        <h2>Esto es lo mío</h2>
+      <div className="container mb-5">
+        <h2 className="mb-3">Esto es lo mío</h2>
 
         <div>
         {habilidades.map((habilidad) => (

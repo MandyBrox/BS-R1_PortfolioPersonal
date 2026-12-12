@@ -26,7 +26,7 @@ function Projects() {
   return (
     <section id="proyectos" className="pb-5">
       <div className="container">
-        <h2>Mis proyectos</h2>
+        <h2 className="mb-3">Mis proyectos</h2>
         <div className="row">
         {proyectos.map((proyecto) => (
             <div className="col-12 col-md-6 col-lg-4 mb-4" key={proyecto.nombre}>

@@ -2,7 +2,7 @@ import foto from '../assets/ImagenCabecera.webp'
 
 function Hero() {
   return (
-    <section id="inicio" className="py-5">
+    <section id="inicio" className="py-3">
         <div className="container">
             <div className="row align-items-center">
 

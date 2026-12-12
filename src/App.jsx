@@ -8,23 +8,26 @@ import Footer from './components/Footer'
 
 function App() {
   return (
-    <div className="container">
-      <div className="row">
-        <div className="order-1 order-md-2">
-          <Navbar />
+    <>
+      <div className="container contenido-principal">
+        <div className="row">
+          <div className="order-1 order-md-2">
+            <Navbar />
+          </div>
+
+          <div className="order-2 order-md-1">
+            <Hero />
+          </div>
         </div>
 
-        <div className="order-2 order-md-1">
-          <Hero />
-        </div>
+        <About />
+        <Skills />
+        <Projects />
+        <Contact />
       </div>
 
-      <About />
-      <Skills />
-      <Projects />
-      <Contact />
       <Footer />
-    </div>
+    </>
   )
 }
 
