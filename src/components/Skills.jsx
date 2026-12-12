@@ -9,7 +9,7 @@ function Skills() {
   return (
     <section id="habilidades">
       <div className="container">
-        <h2>Habilidades</h2>
+        <h2>Esto es lo mío</h2>
 
         <div>
         {habilidades.map((habilidad) => (
